@@ -1,0 +1,463 @@
+.story-backdrop {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #e9e2d8 0%, #ded5c9 100%);
+  padding: 28px 16px 48px;
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  color: #3d1821;
+}
+
+.story-sheet {
+  max-width: 720px;
+  margin: 0 auto;
+  background: #e5e8f1;
+  box-shadow: 0 28px 70px rgba(45, 25, 30, 0.2);
+  overflow: hidden;
+}
+
+/* ===== 1. HERO ===== */
+.story-hero {
+  position: relative;
+  height: 310px;
+  overflow: hidden;
+}
+
+.story-hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 35% 42%;
+  display: block;
+}
+
+.story-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(28, 18, 24, 0.25) 0%,
+    rgba(28, 18, 24, 0.16) 50%,
+    rgba(28, 18, 24, 0.34) 100%
+  );
+}
+
+.story-hero-title {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Caveat", "Dancing Script", cursive;
+  font-size: clamp(3rem, 7vw, 4.3rem);
+  font-weight: 700;
+  color: #ffffff;
+  text-shadow: 0 4px 18px rgba(0, 0, 0, 0.42);
+  letter-spacing: 0.5px;
+}
+
+/* ===== 2. BURGUNDY STARBURST DIVIDER ===== */
+.story-divider-strip {
+  background: #681224;
+  padding: 12px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.story-starburst {
+  width: 26px;
+  height: 26px;
+  fill: #d4ce8a;
+  flex-shrink: 0;
+}
+
+/* ===== 3. STORY INTRO SPLIT ===== */
+.story-intro {
+  background: #e5e8f1;
+  padding: 44px 48px 48px;
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  gap: 34px;
+  align-items: start;
+}
+
+.story-script-heading {
+  margin: 0 0 18px;
+  font-family: "Caveat", "Dancing Script", cursive;
+  font-size: 2.35rem;
+  font-weight: 700;
+  color: #681224;
+  line-height: 1.1;
+}
+
+.story-intro-copy p {
+  margin: 0 0 13px;
+  font-size: 0.84rem;
+  line-height: 1.62;
+  color: #36222a;
+}
+
+.story-intro-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.story-intro-photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(45, 25, 35, 0.14);
+}
+
+.story-intro-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+/* ===== 4. FULL-WIDTH MIDDLE PHOTO ===== */
+.story-mid-banner {
+  height: 290px;
+  overflow: hidden;
+}
+
+.story-mid-banner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+/* ===== 5. PINSTRIPE DETAILS & SCALLOPED STAMPS ===== */
+.story-pinstripe {
+  background: repeating-linear-gradient(
+    90deg,
+    #e5e8f1 0 18px,
+    #d7dce9 18px 20px
+  );
+  padding: 50px 38px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 24px;
+}
+
+.story-stamp {
+  position: relative;
+  width: 100%;
+  max-width: 196px;
+  aspect-ratio: 200 / 250;
+  margin: 0 auto;
+  filter: drop-shadow(0 10px 20px rgba(45, 20, 30, 0.14));
+}
+
+.story-stamp-svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.story-stamp--burgundy .story-stamp-bg {
+  fill: #681224;
+}
+
+.story-stamp--gold .story-stamp-bg {
+  fill: #cbc57f;
+}
+
+.story-stamp-img {
+  position: absolute;
+  top: 5.6%;
+  left: 7%;
+  width: 86%;
+  height: 88.8%;
+  z-index: 1;
+  object-fit: cover;
+  border-radius: 4px;
+  display: block;
+}
+
+.story-details-center {
+  text-align: center;
+  padding: 0 8px;
+}
+
+.story-detail-block {
+  margin-bottom: 20px;
+}
+
+.story-detail-block:last-child {
+  margin-bottom: 0;
+}
+
+.story-detail-block h3 {
+  margin: 0 0 4px;
+  font-family: "Caveat", "Dancing Script", cursive;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #681224;
+  line-height: 1.05;
+}
+
+.story-detail-block p {
+  margin: 0;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: #681224;
+}
+
+/* ===== 6. COLOR-BLOCK SPLIT (SAGE-GOLD LEFT + PHOTO RIGHT) ===== */
+.story-split-block {
+  display: grid;
+  grid-template-columns: 0.44fr 0.56fr;
+  min-height: 310px;
+}
+
+.story-split-left {
+  background: #cbc57f;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  color: #681224;
+}
+
+.story-split-left p {
+  margin: 0 0 12px;
+  font-size: 0.79rem;
+  line-height: 1.55;
+}
+
+.story-outline-pill {
+  margin-top: 8px;
+  padding: 8px 26px;
+  border-radius: 999px;
+  border: 1.5px solid #681224;
+  background: transparent;
+  color: #681224;
+  font-family: inherit;
+  font-size: 0.78rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.story-outline-pill:hover {
+  background: #681224;
+  color: #f6f4e8;
+}
+
+.story-split-right {
+  overflow: hidden;
+  min-height: 300px;
+}
+
+.story-split-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 18%;
+  display: block;
+}
+
+/* ===== 7. BURGUNDY SCALLOPED AWNING ===== */
+.story-awning {
+  background: #e5e8f1;
+}
+
+.story-awning-bar {
+  height: 22px;
+  background: #681224;
+}
+
+.story-awning-scallops {
+  height: 26px;
+  background-image: radial-gradient(circle at 50% 0, #681224 22px, transparent 22.8px);
+  background-size: 44px 26px;
+  background-repeat: repeat-x;
+}
+
+/* ===== 8. STARRED HIGHLIGHT SECTION ===== */
+.story-guide {
+  background: #e5e8f1;
+  padding: 20px 28px 56px;
+  text-align: center;
+  overflow: hidden;
+}
+
+.story-guide-hero {
+  position: relative;
+  padding: 46px 12px 26px;
+}
+
+.story-star {
+  position: absolute;
+  fill: #681224;
+  pointer-events: none;
+}
+
+.story-star-1 { width: 40px; top: 4px; left: 24%; transform: rotate(-12deg); }
+.story-star-2 { width: 22px; top: 68px; left: 8%; transform: rotate(15deg); }
+.story-star-3 { width: 44px; bottom: 8px; left: 8%; transform: rotate(18deg); }
+.story-star-4 { width: 24px; top: 52px; right: 18%; transform: rotate(-16deg); }
+.story-star-5 { width: 16px; top: 120px; right: 6%; transform: rotate(10deg); }
+.story-star-6 { width: 42px; bottom: 6px; right: 14%; transform: rotate(-10deg); }
+.story-star-7 { width: 18px; bottom: 4px; left: 40%; transform: rotate(14deg); }
+
+.story-guide-title {
+  position: relative;
+  z-index: 1;
+  margin: 0 0 12px;
+  font-family: "Caveat", "Dancing Script", cursive;
+  font-size: clamp(2.2rem, 5vw, 3rem);
+  font-weight: 700;
+  color: #681224;
+}
+
+.story-guide-sub {
+  position: relative;
+  z-index: 1;
+  margin: 0 auto 24px;
+  max-width: 420px;
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: #681224;
+}
+
+.story-solid-pill {
+  position: relative;
+  z-index: 1;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 30px;
+  background: #681224;
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.story-solid-pill:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.story-extra-grid {
+  position: relative;
+  z-index: 1;
+  margin-top: 38px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 24px 18px;
+}
+
+.story-extra-item {
+  margin: 0;
+}
+
+.story-extra-item figcaption {
+  margin-top: 8px;
+  font-family: "Caveat", cursive;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #681224;
+}
+
+/* ===== 9. CLOSING PHOTO BANNER ===== */
+.story-closing {
+  position: relative;
+  height: 390px;
+  overflow: hidden;
+}
+
+.story-closing img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 30%;
+  display: block;
+}
+
+.story-closing-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(25, 14, 18, 0.08) 25%,
+    rgba(25, 14, 18, 0.56) 100%
+  );
+}
+
+.story-closing-quote {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 26px;
+  margin: 0;
+  text-align: center;
+  font-family: "Caveat", "Dancing Script", cursive;
+  font-size: clamp(1.65rem, 4vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.15;
+  color: #ffffff;
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.55);
+}
+
+/* ===== MOBILE ===== */
+@media (max-width: 640px) {
+  .story-backdrop {
+    padding: 0;
+  }
+
+  .story-hero {
+    height: 250px;
+  }
+
+  .story-divider-strip {
+    padding: 10px 14px;
+  }
+
+  .story-starburst {
+    width: 20px;
+    height: 20px;
+  }
+
+  .story-intro {
+    grid-template-columns: 1fr;
+    padding: 32px 22px 36px;
+    gap: 24px;
+  }
+
+  .story-mid-banner {
+    height: 230px;
+  }
+
+  .story-pinstripe {
+    grid-template-columns: 1fr;
+    padding: 36px 22px;
+    gap: 28px;
+  }
+
+  .story-split-block {
+    grid-template-columns: 1fr;
+  }
+
+  .story-split-right {
+    min-height: 280px;
+  }
+
+  .story-star-1 { left: 10%; }
+  .story-star-4 { right: 10%; }
+
+  .story-closing {
+    height: 320px;
+  }
+}

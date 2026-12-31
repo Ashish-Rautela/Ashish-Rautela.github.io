@@ -1,0 +1,476 @@
+/* ===== COQUETTE YEAR-END LOVE LETTER (2026) ===== */
+.letter26-page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  position: relative;
+  overflow: clip;
+  display: flex;
+  justify-content: center;
+  padding: clamp(54px, 6.5vh, 72px) 18px 56px;
+  background:
+    radial-gradient(circle at 50% 12%, rgba(255, 255, 255, 0.88), transparent 56%),
+    linear-gradient(175deg, #fdf6f8 0%, #fae7ee 52%, #f4d3df 100%);
+  font-family: "Plus Jakarta Sans", "Nunito", sans-serif;
+  color: #5f2136;
+}
+
+.letter26-bg-floats {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.letter26-bg-heart {
+  position: absolute;
+  bottom: -28px;
+  color: rgba(184, 75, 112, 0.28);
+  animation: letter26Float linear infinite;
+}
+
+@keyframes letter26Float {
+  0% { transform: translateY(0) scale(0.9); opacity: 0; }
+  18% { opacity: 0.9; }
+  85% { opacity: 0.85; }
+  100% { transform: translateY(-110vh) scale(1.15); opacity: 0; }
+}
+
+.letter26-main {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 740px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.letter26-kicker {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 3.2px;
+  text-transform: uppercase;
+  color: #a6526d;
+  margin-bottom: 4px;
+}
+
+.letter26-title {
+  margin: 0 0 26px;
+  font-family: "Dancing Script", cursive;
+  font-size: clamp(2.8rem, 6vw, 4rem);
+  font-weight: 700;
+  color: #70223b;
+  text-shadow: 0 2px 0 rgba(255, 255, 255, 0.9);
+  line-height: 1.05;
+  text-align: center;
+}
+
+/* ===== SEALED ENVELOPE ===== */
+.letter26-envelope-stage {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+.letter26-envelope {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+  padding: 16px;
+  border-radius: 26px;
+  background: linear-gradient(165deg, #fffcfd 0%, #fce5ee 100%);
+  border: 1.5px solid rgba(184, 75, 112, 0.28);
+  box-shadow:
+    0 24px 54px rgba(145, 56, 86, 0.18),
+    0 2px 0 rgba(255, 255, 255, 0.95) inset;
+  cursor: pointer;
+  transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.letter26-envelope:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 30px 64px rgba(145, 56, 86, 0.24),
+    0 2px 0 rgba(255, 255, 255, 0.95) inset;
+}
+
+.letter26-envelope:focus-visible {
+  outline: 2px dashed #9e3256;
+  outline-offset: 6px;
+}
+
+.letter26-env-flap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 92px;
+  z-index: 2;
+  background: linear-gradient(180deg, rgba(246, 200, 218, 0.72) 0%, rgba(252, 229, 238, 0.18) 100%);
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  pointer-events: none;
+}
+
+.letter26-env-inner {
+  position: relative;
+  z-index: 1;
+  border: 1.5px dashed rgba(184, 75, 112, 0.28);
+  border-radius: 18px;
+  padding: 28px 22px 26px;
+  background: rgba(255, 255, 255, 0.68);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.letter26-env-sticker {
+  width: 156px;
+  height: auto;
+  margin-bottom: 14px;
+  filter: drop-shadow(0 8px 16px rgba(145, 56, 86, 0.16));
+  transition: transform 0.3s ease;
+}
+
+.letter26-envelope:hover .letter26-env-sticker {
+  transform: scale(1.04) rotate(-2deg);
+}
+
+.letter26-env-to,
+.letter26-env-from {
+  margin: 0;
+  font-family: "Handlee", cursive;
+  color: #6b253c;
+}
+
+.letter26-env-to {
+  font-size: 1.24rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.letter26-env-from {
+  font-size: 0.98rem;
+  color: #8f435c;
+  margin-bottom: 22px;
+}
+
+.letter26-env-to span,
+.letter26-env-from span {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #a6526d;
+  margin-right: 4px;
+}
+
+.letter26-seal-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 24px 10px 12px;
+  border: none;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #c93b6b 0%, #9b244e 100%);
+  color: #fff9fb;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(155, 36, 78, 0.28);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.letter26-seal-btn:hover {
+  transform: scale(1.04);
+  box-shadow: 0 14px 28px rgba(155, 36, 78, 0.34);
+}
+
+.letter26-wax-heart {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgba(255, 240, 245, 0.24);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  animation: letter26Pulse 1.8s ease-in-out infinite;
+}
+
+@keyframes letter26Pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.12); }
+}
+
+/* ===== UNFOLDED STATIONERY LETTER ===== */
+.letter26-paper-wrap {
+  width: 100%;
+  animation: letter26Unfold 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes letter26Unfold {
+  from { opacity: 0; transform: translateY(16px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.letter26-paper {
+  position: relative;
+  border-radius: 24px;
+  padding: 28px 42px 36px 56px;
+  border: 1.5px solid rgba(184, 75, 112, 0.22);
+  background-color: #fffcf7;
+  background-image:
+    linear-gradient(90deg, transparent 36px, rgba(226, 126, 158, 0.22) 36px, rgba(226, 126, 158, 0.22) 37.5px, transparent 37.5px),
+    repeating-linear-gradient(transparent 0 33px, rgba(214, 118, 150, 0.11) 33px 34px);
+  box-shadow:
+    0 24px 60px rgba(130, 48, 76, 0.16),
+    0 2px 0 rgba(255, 255, 255, 0.9) inset;
+  text-align: left;
+}
+
+.letter26-paper-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.letter26-date-pill {
+  display: inline-block;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: #fdebf2;
+  border: 1px solid rgba(184, 75, 112, 0.22);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1.3px;
+  text-transform: uppercase;
+  color: #8f3553;
+}
+
+.letter26-fold-btn {
+  border: 1px solid rgba(184, 75, 112, 0.28);
+  border-radius: 999px;
+  padding: 5px 14px;
+  background: rgba(255, 255, 255, 0.85);
+  color: #8a3a55;
+  font-family: inherit;
+  font-size: 0.74rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.letter26-fold-btn:hover {
+  background: #8a3a55;
+  color: #fff9fb;
+}
+
+/* Polaroid hug sticker */
+.letter26-polaroid {
+  position: relative;
+  float: right;
+  width: 158px;
+  margin: 4px 0 14px 22px;
+  padding: 10px 10px 12px;
+  background: #ffffff;
+  border: 1px solid rgba(184, 75, 112, 0.2);
+  border-radius: 14px;
+  box-shadow: 0 12px 26px rgba(135, 50, 80, 0.14);
+  transform: rotate(2.8deg);
+}
+
+.letter26-polaroid img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+.letter26-tape {
+  position: absolute;
+  top: -9px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-3deg);
+  width: 58px;
+  height: 17px;
+  border-radius: 3px;
+  background: rgba(244, 179, 203, 0.72);
+  border: 1px dashed rgba(184, 75, 112, 0.25);
+}
+
+.letter26-salutation {
+  margin: 0 0 12px;
+  font-family: "Dancing Script", cursive;
+  font-size: clamp(2rem, 4vw, 2.5rem);
+  font-weight: 700;
+  color: #70223b;
+  line-height: 1.15;
+}
+
+.letter26-intro {
+  margin: 0 0 20px;
+  font-family: "Handlee", cursive;
+  font-size: 1.08rem;
+  line-height: 1.72;
+  color: #63283d;
+}
+
+.letter26-chapters {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  clear: right;
+}
+
+.letter26-chapter {
+  padding-left: 14px;
+  border-left: 2.5px solid rgba(214, 118, 150, 0.45);
+}
+
+.letter26-chapter-tag {
+  display: inline-block;
+  margin-bottom: 4px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  color: #a64a68;
+}
+
+.letter26-chapter p {
+  margin: 0;
+  font-family: "Handlee", cursive;
+  font-size: 1.06rem;
+  line-height: 1.72;
+  color: #4f1d2f;
+}
+
+/* Sign-off */
+.letter26-signoff {
+  margin-top: 26px;
+  padding-top: 20px;
+  border-top: 1.5px dashed rgba(184, 75, 112, 0.25);
+}
+
+.letter26-petname {
+  margin: 0 0 6px;
+  font-family: "Dancing Script", cursive;
+  font-size: clamp(1.42rem, 3.1vw, 1.88rem);
+  font-weight: 700;
+  color: #8b2849;
+}
+
+.letter26-sig {
+  margin: 0 0 18px;
+  font-family: "Caveat", cursive;
+  font-size: 1.45rem;
+  font-weight: 700;
+  color: #6b253c;
+}
+
+.letter26-hug-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  padding: 14px 18px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fff5f8 0%, #fce8f0 100%);
+  border: 1px solid rgba(184, 75, 112, 0.2);
+}
+
+.letter26-rose-icon {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.letter26-hug-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.letter26-hug-btn {
+  border: none;
+  border-radius: 999px;
+  padding: 9px 20px;
+  background: #9b2951;
+  color: #fff9fb;
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 18px rgba(155, 41, 81, 0.22);
+  transition: transform 0.18s ease, background 0.2s ease;
+}
+
+.letter26-hug-btn:hover {
+  transform: translateY(-2px);
+  background: #801f41;
+}
+
+.letter26-hug-note {
+  font-family: "Handlee", cursive;
+  font-size: 0.92rem;
+  color: #8f3553;
+}
+
+.letter26-bottom-nav {
+  margin-top: 22px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.letter26-nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  background: rgba(255, 250, 252, 0.88);
+  border: 1.5px solid rgba(158, 50, 86, 0.28);
+  color: #70223b;
+  font-size: 0.84rem;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 8px 18px rgba(145, 56, 86, 0.1);
+  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.letter26-nav-link:hover {
+  background: #872b49;
+  color: #fff9fb;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .letter26-paper {
+    padding: 22px 20px 28px 22px;
+    background-image: repeating-linear-gradient(
+      transparent 0 33px,
+      rgba(214, 118, 150, 0.11) 33px 34px
+    );
+  }
+
+  .letter26-polaroid {
+    float: none;
+    width: 140px;
+    margin: 6px auto 16px;
+  }
+}

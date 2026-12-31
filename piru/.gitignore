@@ -1,0 +1,4 @@
+_app/node_modules/
+_app/.vite/
+_app/dist/
+debug.log
