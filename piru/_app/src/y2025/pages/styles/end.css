@@ -6,7 +6,7 @@
   animation: dreamyGradient 16s ease infinite;
   font-family: "Comic Sans MS", "Poppins", cursive;
   text-align: center;
-  padding-top: 50px;
+  padding: 68px 16px 56px;
   overflow: hidden;
 }
 
@@ -17,9 +17,9 @@
 }
 
 .end-header {
-  font-size: 3.2rem;
+  font-size: clamp(1.75rem, 5.4vw, 3.2rem);
   color: white;
-  margin-bottom: 70px;
+  margin-bottom: clamp(32px, 6vw, 70px);
   animation: fadeInDown 1.2s ease;
 }
 
@@ -31,13 +31,13 @@
 .icon-layout {
   display: flex;
   flex-direction: column;
-  gap: 90px;
+  gap: clamp(32px, 6vw, 80px);
 }
 
 .icon-row {
   display: flex;
   justify-content: center;
-  gap: 160px;
+  gap: clamp(24px, 8vw, 140px);
   flex-wrap: wrap;
 }
 

@@ -1,23 +1,23 @@
 .sunflower-page {
   min-height: 100vh;
-  padding: 90px 20px 120px;
+  padding: 72px 16px 80px;
   background: linear-gradient(180deg, #fff6e0, #fffdf5);
   font-family: "Nunito", "Quicksand", sans-serif;
   text-align: center;
 }
 
 .sunflower-title {
-  font-size: 3.2rem;
+  font-size: clamp(2.1rem, 6vw, 3.2rem);
   font-family: "Dancing Script", cursive;
   color: #4b3621;
   margin-bottom: 12px;
 }
 
 .sunflower-subtitle {
-  font-size: 1.1rem;
+  font-size: clamp(0.98rem, 2.5vw, 1.1rem);
   color: #6b4a2d;
   max-width: 520px;
-  margin: 0 auto 70px;
+  margin: 0 auto clamp(34px, 6vw, 70px);
   line-height: 1.6;
 }
 
@@ -25,8 +25,8 @@
   max-width: 1000px;
   margin: 0 auto;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 60px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+  gap: clamp(24px, 5vw, 54px);
 }
 
 .sunflower-card {

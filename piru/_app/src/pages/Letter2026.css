@@ -460,8 +460,16 @@
 }
 
 @media (max-width: 640px) {
+  .letter26-page {
+    padding: 58px 14px 44px;
+  }
+
+  .letter26-env-inner {
+    padding: 24px 16px 22px;
+  }
+
   .letter26-paper {
-    padding: 22px 20px 28px 22px;
+    padding: 20px 18px 26px;
     background-image: repeating-linear-gradient(
       transparent 0 33px,
       rgba(214, 118, 150, 0.11) 33px 34px
@@ -472,5 +480,14 @@
     float: none;
     width: 140px;
     margin: 6px auto 16px;
+  }
+
+  .letter26-hug-box {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .letter26-hug-actions {
+    align-items: center;
   }
 }

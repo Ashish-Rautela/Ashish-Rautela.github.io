@@ -100,8 +100,7 @@
   display: flex;
   flex-direction: column;
   position: relative;
-  width: 268px;
-  max-width: 88vw;
+  width: min(268px, 100%);
   padding: 12px;
   border-radius: 22px;
   border: 1.5px solid rgba(184, 75, 112, 0.24);
@@ -331,7 +330,7 @@
 }
 
 .y2026-option-card {
-  width: 246px;
+  width: min(246px, 100%);
 }
 
 .y2026-option-thumb {
@@ -442,11 +441,32 @@
 }
 
 @media (max-width: 640px) {
+  .portal-page {
+    padding: 36px 14px 32px;
+  }
+
+  .y2026-hub {
+    padding: 62px 14px 32px;
+  }
+
   .portal-files {
-    gap: 32px;
+    gap: 28px;
   }
 
   .portal-subtitle {
-    margin-bottom: 28px;
+    margin-bottom: 24px;
+  }
+
+  .portal-card-art,
+  .y2026-option-thumb {
+    width: 124px;
+    height: 124px;
+  }
+
+  .piru-files-pill {
+    top: 10px;
+    left: 10px;
+    padding: 6px 11px;
+    font-size: 0.74rem;
   }
 }

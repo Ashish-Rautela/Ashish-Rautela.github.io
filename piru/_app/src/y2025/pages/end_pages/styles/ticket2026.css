@@ -5,10 +5,11 @@
   align-items: center;
   justify-content: center;
   font-family: "Nunito", "Quicksand", sans-serif;
-  padding: 40px 20px;
+  padding: 68px 16px 40px;
 }
 
 .ticket-page .ticket-wrapper {
+  width: 100%;
   text-align: center;
 }
 
@@ -118,6 +119,15 @@
     flex-direction: column;
   }
 
+  .ticket-page .ticket-left {
+    min-width: 0;
+    padding: 28px 20px;
+  }
+
+  .ticket-page .ticket-left h1 {
+    font-size: clamp(2.8rem, 10vw, 3.8rem);
+  }
+
   .ticket-page .ticket-divider {
     height: 14px;
     width: 100%;
@@ -131,6 +141,11 @@
   }
 
   .ticket-page .ticket-right {
+    padding: 26px 20px;
     text-align: center;
+  }
+
+  .ticket-page .ticket-right h2 {
+    font-size: clamp(2.1rem, 8vw, 3rem);
   }
 }

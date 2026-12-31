@@ -1,7 +1,7 @@
 /* ================= PAGE ================= */
 .second-container {
   min-height: 100vh;
-  padding: 90px 20px;
+  padding: 72px 16px 54px;
   background:
     radial-gradient(
       ellipse at top,
@@ -46,8 +46,8 @@
 }
 
 .second-container .title {
-  font-size: 2.7rem;
-  margin-bottom: 60px;
+  font-size: clamp(1.75rem, 5.2vw, 2.7rem);
+  margin-bottom: clamp(28px, 6vw, 60px);
   color: #fff7f2;
   text-shadow: 0 4px 14px rgba(140, 80, 80, 0.35);
 }
@@ -60,8 +60,9 @@
   );
   opacity: 0.75;
   border-radius: 34px;
-  padding: 32px 30px;
-  margin: 28px auto;
+  padding: clamp(22px, 4vw, 32px) clamp(18px, 4vw, 30px);
+  margin: 24px auto;
+  width: 100%;
   max-width: 460px;
   box-shadow:
     0 20px 42px rgba(180, 110, 120, 0.28),
@@ -107,9 +108,10 @@
 }
 
 .second-container .finish-btn {
-  margin-top: 60px;
-  padding: 18px 64px;
-  font-size: 22px;
+  margin-top: clamp(32px, 6vw, 60px);
+  padding: 16px clamp(32px, 8vw, 64px);
+  font-size: clamp(18px, 4.5vw, 22px);
+  max-width: 100%;
   border-radius: 999px;
   border: none;
   cursor: pointer;

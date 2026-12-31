@@ -5,7 +5,7 @@
   justify-content: center;
   align-items: flex-start;
   font-family: "Nunito", sans-serif;
-  padding: 90px 20px 70px;
+  padding: 74px 16px 56px;
   position: relative;
   overflow: hidden;
 }
@@ -47,11 +47,12 @@
 
 .love-letter-page .letter-text {
   font-family: "Handlee", cursive;
-  font-size: 1.35rem;
+  font-size: clamp(1.06rem, 3.2vw, 1.35rem);
   font-weight: 700;
-  line-height: 2;
+  line-height: 1.9;
   color: #c7375f;
   white-space: pre-line;
+  overflow-wrap: break-word;
   text-align: center;
 }
 

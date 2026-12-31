@@ -623,14 +623,31 @@
   }
 }
 
-@media (max-width: 720px) {
+@media (max-width: 760px) {
   .t27-page {
-    padding-top: 64px;
+    padding: 96px 14px 42px;
+  }
+
+  .t27-music-bar {
+    top: 46px;
+    left: 10px;
+    right: 10px;
+    justify-content: center;
+    gap: 6px;
   }
 
   .t27-song-tab {
-    padding: 4px 9px;
-    font-size: 0.7rem;
+    padding: 5px 10px;
+    font-size: 0.72rem;
+  }
+
+  .t27-music-pill {
+    padding: 6px 12px;
+    font-size: 0.72rem;
+  }
+
+  .t27-photo-box {
+    height: clamp(240px, 44vh, 410px);
   }
 
   .t27-ticket {
@@ -638,7 +655,8 @@
   }
 
   .t27-ticket-left {
-    padding: 26px 20px;
+    min-width: 0;
+    padding: 24px 18px;
   }
 
   .t27-ticket-divider {
@@ -657,11 +675,20 @@
   }
 
   .t27-ticket-right {
-    padding: 24px 22px 28px;
+    padding: 22px 18px 26px;
     text-align: center;
   }
 
   .t27-pass-header {
     flex-direction: column-reverse;
+  }
+
+  .t27-lovely-line {
+    padding: 15px 16px;
+  }
+
+  .t27-ctrl-btn {
+    padding: 8px 14px;
+    font-size: 0.8rem;
   }
 }

@@ -1,6 +1,7 @@
 /* ===== Page Container ===== */
 .y2025-home.container {
   min-height: 100vh;
+  padding: 58px 16px 36px;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -78,8 +79,8 @@
 
 /* ===== TEXT ===== */
 .y2025-home h1 {
-  font-size: 2.45rem;
-  margin-bottom: 32px;
+  font-size: clamp(1.65rem, 5.5vw, 2.45rem);
+  margin-bottom: clamp(20px, 5vw, 32px);
   font-weight: 700;
   color: #fff7f2;
   text-shadow:
@@ -97,13 +98,15 @@
 .y2025-home .buttons {
   position: relative;
   display: flex;
-  gap: 34px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(14px, 4vw, 34px);
   z-index: 1;
 }
 
 .y2025-home button {
-  padding: 18px 54px;
-  font-size: 22px;
+  padding: clamp(13px, 3vw, 18px) clamp(30px, 7vw, 54px);
+  font-size: clamp(17px, 4.2vw, 22px);
   border-radius: 999px;
   border: none;
   cursor: pointer;

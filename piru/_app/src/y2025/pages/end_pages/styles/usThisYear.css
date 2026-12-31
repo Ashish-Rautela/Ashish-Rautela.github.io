@@ -1,14 +1,15 @@
 .us-page {
   min-height: 100vh;
-  padding: 80px 20px 120px;
+  padding: 72px 16px 80px;
+  overflow-x: hidden;
   background: linear-gradient(180deg, #fff5e6, #fffdf5);
   font-family: "Nunito", "Quicksand", sans-serif;
 }
 
 .us-title {
   text-align: center;
-  font-size: 3rem;
-  margin-bottom: 80px;
+  font-size: clamp(2.1rem, 6vw, 3rem);
+  margin-bottom: clamp(36px, 6vw, 80px);
   color: #4b3621;
   font-family: "Dancing Script", cursive;
 }
@@ -18,7 +19,7 @@
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 100px;
+  gap: clamp(44px, 7vw, 90px);
 }
 
 .us-page .memory {
@@ -33,9 +34,10 @@
 
 .us-page .memory-text {
   flex: 1;
+  width: 100%;
   background: rgba(255, 253, 245, 0.95);
   border-radius: 24px;
-  padding: 36px 32px;
+  padding: clamp(20px, 4vw, 36px) clamp(18px, 4vw, 32px);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
   position: relative;
 }
